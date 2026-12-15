@@ -1,0 +1,16 @@
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\bin\Debug\net10.0-windows\Hospital Charges.exe
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\bin\Debug\net10.0-windows\Hospital Charges.deps.json
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\bin\Debug\net10.0-windows\Hospital Charges.runtimeconfig.json
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\bin\Debug\net10.0-windows\Hospital Charges.dll
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\bin\Debug\net10.0-windows\Hospital Charges.pdb
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\Hospital_Charges.HospitalCharges.resources
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\Hospital Charges.csproj.GenerateResource.cache
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\Hospital Charges.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\Hospital Charges.AssemblyInfoInputs.cache
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\Hospital Charges.AssemblyInfo.cs
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\Hospital Charges.csproj.CoreCompileInputs.cache
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\Hospital Charges.dll
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\refint\Hospital Charges.dll
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\Hospital Charges.pdb
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\Hospital Charges.genruntimeconfig.cache
+C:\Users\antho\OneDrive - Central Community College\Anthony School CCC\C# Programming\Hospital Charges\Hospital Charges\obj\Debug\net10.0-windows\ref\Hospital Charges.dll
