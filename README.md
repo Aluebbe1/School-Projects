@@ -18,3 +18,5 @@ Software development and coursework projects completed as part of the **Associat
 * **Tech Stack:** HTML5, CSS3, Bootstrap 5
 * **Overview:** Responsive four-page business website (`Home`, `About`, `Services`, `Contact`) featuring a collapsible navigation bar and custom stylesheets.
 
+![Web Development Project](web-development-project.png)
+
